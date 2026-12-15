@@ -88,7 +88,6 @@ Mọi tham số nằm trong `dq/quy_tac.yaml`, không cần sửa code:
 
 ## Tài liệu
 
-- [`PHUONG_PHAP.md`](PHUONG_PHAP.md): phương pháp chi tiết cho người viết báo cáo.
 - Nhóm 11 - DS317: [Báo cáo đo lường CLDL](https://drive.google.com/file/d/1Br6i8xYdZ34tpKI1tv8TRRauCLIItDoi/view?usp=sharing) (Phần A, Phụ lục F).
 - Nguyen, T., Nguyen, H.-T., & Nguyen-Hoang, T.-A. (2027). TEMPO-DQ framework. *Information Processing & Management, 64*, 105175. [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0306457326005650)
 - Nguyễn Thị Anh Thư. Notebook *DS317_C4 – Đo lường và giám sát chất lượng dữ liệu*. [Colab](https://colab.research.google.com/drive/1s4iwqlD7ojVKbU7Bij-iKLTJ8vWEpua9)
